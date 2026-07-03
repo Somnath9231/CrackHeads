@@ -1,0 +1,6 @@
+{
+  "name": "CrackHeads Placement Accelerator",
+  "description": "An elite high-density placement preparation portal with automated AI-powered roadmaps and simulated technical mock interview loops.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
